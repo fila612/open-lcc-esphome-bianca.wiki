@@ -1,5 +1,7 @@
-Welcome to the open-lcc-esphome-bianca wiki!
+# open-lcc-esphome-bianca
 
-## Pages
+ESPHome configuration for the Open-LCC conversion of a Lelit Bianca: a dual-MCU setup where an RP2040 drives the machine through its built-in Gicar controller, and an ESP32-S3 handles WiFi, Home Assistant integration, and the on-machine display.
 
-- [Flashing Guide](Flashing-Guide) — how to flash the ESP32-S3 (ESPHome) side of the Open-LCC Lelit Bianca conversion: hardware layout, local component patches, the two deployment paths (local repo vs. Home Assistant add-on), and situational procedures for production vs. test/validation flashing.
+## Guides
+
+- [Flashing Guide](Home/Flashing-Guide) — hardware layout, repo structure, local component patches to preserve, and step-by-step procedures for flashing a board.
